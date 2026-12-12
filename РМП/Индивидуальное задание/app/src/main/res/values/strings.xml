@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matule</string>
+
+    <string name="privacy_title">Политика конфиденциальности</string>
+
+    <string name="agreement_title">Пользовательское соглашение</string>
+</resources>

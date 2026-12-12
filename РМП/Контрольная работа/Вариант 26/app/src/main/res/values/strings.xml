@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Вариант 26</string>
+    <string name="numbers">1. Последовательность чисел</string>
+    <string name="colors">2. Работа с цветом · ЛР 7</string>
+    <string name="buttons">3. Обработка нажатий · ЛР 5</string>
+    <string name="zero">0</string>
+    <string name="next_number">NextNumber</string>
+    <string name="add">Add</string>
+    <string name="clear_text">Clear Text</string>
+    <string name="clear_list">ClearList</string>
+    <string name="text_view_1">TextView1</string>
+    <string name="text_view_2">TextView2</string>
+    <string name="red_green">Red - Green</string>
+    <string name="yellow_blue">Yellow - Blue</string>
+    <string name="black_white">Black - White</string>
+    <string name="red">Red</string>
+    <string name="blue">Blue</string>
+    <string name="black">Black</string>
+    <string name="btn1">Btn1</string>
+    <string name="btn2">Btn2</string>
+    <string name="btn3">Btn3</string>
+    <string name="btn4">Btn4</string>
+    <string name="pressed">***</string>
+</resources>

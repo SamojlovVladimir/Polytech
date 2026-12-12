@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Вариант 16</string>
+    <string name="task_list">1. Список (задание 1)</string>
+    <string name="task_buttons">2. Обработка нажатий · ЛР 5</string>
+    <string name="task_calc">3. Калькулятор · ЛР 8</string>
+    <string name="add_star">Add *</string>
+    <string name="add_to_list">Add To List</string>
+    <string name="clear">Clear</string>
+    <string name="btn1">Btn1</string>
+    <string name="btn2">Btn2</string>
+    <string name="btn3">Btn3</string>
+    <string name="btn4">Btn4</string>
+    <string name="pressed">***</string>
+    <string name="plus">+</string>
+    <string name="minus">-</string>
+    <string name="multiply">*</string>
+    <string name="divide">/</string>
+    <string name="enter_numbers">Введите два целых числа</string>
+    <string name="div_zero">Деление на ноль</string>
+</resources>

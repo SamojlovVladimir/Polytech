@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp">
+    <HorizontalScrollView android:id="@+id/sequence_scroll"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp" android:fillViewport="true">
+        <TextView android:id="@+id/sequence" style="@style/ColorLabel"
+            android:layout_width="wrap_content" android:layout_marginBottom="0dp"
+            android:background="@drawable/outlined_label" android:paddingEnd="16dp"
+            android:singleLine="true" android:text="@string/zero" />
+    </HorizontalScrollView>
+    <Button android:id="@+id/next_number" style="@style/RegularButton" android:text="@string/next_number" />
+    <Button android:id="@+id/add" style="@style/RegularButton" android:text="@string/add" />
+    <Button android:id="@+id/clear_text" style="@style/RegularButton" android:text="@string/clear_text" />
+    <Button android:id="@+id/clear_list" style="@style/RegularButton" android:text="@string/clear_list" />
+    <ListView android:id="@+id/saved_sequences" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>

@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp">
+    <EditText android:id="@+id/input" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:inputType="text" />
+    <Button android:id="@+id/add_star" style="@style/RegularButton" android:text="@string/add_star" />
+    <Button android:id="@+id/add_to_list" style="@style/RegularButton" android:text="@string/add_to_list" />
+    <Button android:id="@+id/clear" style="@style/RegularButton" android:text="@string/clear" />
+    <ListView android:id="@+id/list" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>

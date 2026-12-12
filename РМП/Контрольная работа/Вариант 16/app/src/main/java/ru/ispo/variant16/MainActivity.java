@@ -1,0 +1,20 @@
+package ru.ispo.variant16;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.os.Bundle;
+
+public class MainActivity extends Activity {
+    @Override
+    protected void onCreate(Bundle state) {
+        super.onCreate(state);
+        setContentView(R.layout.activity_main);
+        findViewById(R.id.open_list).setOnClickListener(v -> open(TaskListActivity.class));
+        findViewById(R.id.open_buttons).setOnClickListener(v -> open(ButtonsActivity.class));
+        findViewById(R.id.open_calc).setOnClickListener(v -> open(CalcActivity.class));
+    }
+
+    private void open(Class<? extends Activity> activity) {
+        startActivity(new Intent(this, activity));
+    }
+}
